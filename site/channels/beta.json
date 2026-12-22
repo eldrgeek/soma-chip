@@ -1,9 +1,9 @@
 {
-  "version": "4.5.0",
-  "js": "v/4.5.0/soma-feedback.js",
-  "css": "v/4.5.0/soma-feedback.css",
+  "version": "4.5.1",
+  "js": "v/4.5.1/soma-feedback.js",
+  "css": "v/4.5.1/soma-feedback.css",
   "sri": {
-    "js": "sha256-GcnJ0brcbxumP/PKIenzGsjzs/rdF81MW8jRibZaNQw=",
+    "js": "sha256-64BMVjIXnP4nM6rJ8pPoelQHft/0RpOYAtWOap2GHGY=",
     "css": "sha256-+rDSbyjjkBvJAfeccaM6Wpo5wNMT3zJ5gRPFzmz0zOc="
   }
 }
